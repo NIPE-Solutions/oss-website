@@ -36,7 +36,7 @@ of truth. There are no visitor-time GitHub or npm API requests.
 
 ## Development
 
-Use Node.js 24 and npm 11.
+Use Node.js 24 or 26 with npm 11.
 
 ```bash
 npm install
