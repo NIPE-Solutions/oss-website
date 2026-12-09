@@ -15,7 +15,7 @@ export function SiteHeader() {
           aria-label="NIPE Open Source home"
         >
           <span className="site-identity__mark" aria-hidden="true" />
-          <span>NIPE</span>
+          <span>NIPE</span>{' '}
           <span className="site-identity__scope">Open Source</span>
         </a>
         <nav className="primary-navigation" aria-label="Primary">
