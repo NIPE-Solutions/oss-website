@@ -138,7 +138,7 @@ describe('project support routes', () => {
     )
     expect(
       within(website).getByRole('link', {
-        name: 'Email a website vulnerability report',
+        name: 'Email website security',
       }),
     ).toHaveAttribute('href', 'mailto:office@nipesolutions.com')
   })

@@ -26,12 +26,7 @@ export default function SecurityPage() {
           URL, reproduction steps, and impact to the site maintainer. Do not
           disclose sensitive details in a public issue.
         </p>
-        <a
-          href={`mailto:${operator.email}`}
-          aria-label="Email a website vulnerability report"
-        >
-          Email website security
-        </a>
+        <a href={`mailto:${operator.email}`}>Email website security</a>
       </section>
 
       <section aria-labelledby="security-routes-heading">
